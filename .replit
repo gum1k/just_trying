@@ -1,0 +1,19 @@
+modules = ["nodejs-20", "python-3.12", "web"]
+
+# Run both pip install and npm install, then start the development server
+run = "pip install -r api/requirements.txt && npm install && npm run dev"
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+run = ["sh", "-c", "gunicorn -w 4 -b 0.0.0.0:5328 'api.index:app'"]
+build = ["sh", "-c", "npm run build"]
+
+[[ports]]
+localPort = 3000
+externalPort = 3000
+
+[[ports]]
+localPort = 5328
+externalPort = 8080
