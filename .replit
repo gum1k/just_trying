@@ -17,3 +17,15 @@ externalPort = 3000
 [[ports]]
 localPort = 5328
 externalPort = 8080
+
+[workflows]
+runButton = "Shell Dev"
+
+[[workflows.workflow]]
+name = "Shell Dev"
+author = 18018521
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "./dev.sh"
