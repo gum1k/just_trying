@@ -5,5 +5,5 @@
 pip install -r api/requirements.txt
 npm install
 
-# Start development servers
-npm run dev
+# Start development servers with Turbopack
+NEXT_TURBO=1 npm run dev
