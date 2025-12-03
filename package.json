@@ -6,7 +6,7 @@
     "dev": "concurrently \"npm run next-dev\" \"npm run flask-dev\""
   },
   "dependencies": {
-    "next": "^15.3.2",
+    "next": "^15.4.8",
     "pinata-web3": "latest",
     "react": "latest",
     "react-dom": "latest"
